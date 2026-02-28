@@ -67,10 +67,10 @@ Una aplicación web de login simple y moderna con validación de credenciales, d
 ```
 Login/
 ├── index.html           # Página de login principal
-├── welcome.html         # Página de bienvenida
-├── styles.css           # Estilos compartidos
+├── welcome.html         # Página de bienvenida y chat interactivo
+├── styles.css           # Estilos compartidos y de chat
 ├── script.js            # Lógica del login
-├── welcome.js           # Lógica de la página de bienvenida
+├── welcome.js           # Lógica de la página de bienvenida y comportamiento del chat
 └── README.md            # Este archivo
 ```
 
@@ -80,6 +80,7 @@ Login/
 - **Texto Principal**: `#333` (Gris oscuro)
 - **Mensaje de Error**: Fondo rojo claro, texto rojo
 - **Mensaje de Éxito**: Fondo verde claro, texto verde
+- **Chat**: Caja central blanca con sombras suaves y bordes redondeados. Mensajes de usuario en azul claro y de bot en gris claro.
 
 ## 📱 Responsive Design
 
@@ -116,11 +117,12 @@ La aplicación se adapta automáticamente a diferentes tamaños de pantalla:
     └────────┬──────────────────┘
              │
              ▼
-    ┌──────────────────┐
-    │ welcome.html     │
-    │ (Bienvenida)     │
-    │ "Bienvenido Admin"│
-    └──────────────────┘
+    ┌───────────────────────────────────────────────┐
+    │ welcome.html                                 │
+    │ (Bienvenida + Chat)                          │
+    │ "Bienvenido al chat de Reconversión de Talentos" →
+    │  cuadro con entradas y respuesta de IA básica │
+    └───────────────────────────────────────────────┘
 ```
 
 ## 💻 Tecnologías Utilizadas
@@ -174,7 +176,15 @@ La aplicación se adapta automáticamente a diferentes tamaños de pantalla:
 - ✨ Botón "Cerrar Sesión" en página de bienvenida
 - ✨ Protección: redirige al login si accedes a welcome.html sin sesión
 
-## 🚦 Estados del Sistema
+## � Funcionalidades del Chat
+
+- ✅ Mensaje inicial del bot: "Bienvenido, `<usuario>`, en qué puedo ayudarte".
+- ✅ Caja de chat centrada, pequeña y con diseño amigable.
+- ✅ Mensajes de usuario alineados a la derecha; mensajes del bot a la izquierda.
+- ⏱ Inactividad de 30 segundos dispara recordatorio: "Indícame en qué puedo ayudarte".
+- 🔄 Botón de cierre de sesión ubicado bajo el chat.
+
+## �🚦 Estados del Sistema
 
 ### Login Incorrecto
 ```

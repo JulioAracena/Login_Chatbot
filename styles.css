@@ -127,26 +127,86 @@ body {
     padding: 20px;
 }
 
-.welcome-box {
-    background: white;
-    padding: 60px 40px;
-    border-radius: 10px;
-    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
-    max-width: 600px;
-    margin: 0 auto;
+/* Título sobre el chat */
+.chat-page-title {
     text-align: center;
-}
-
-.welcome-box h1 {
+    font-size: 24px;
     color: #333;
-    font-size: 36px;
-    margin-bottom: 15px;
+    margin-bottom: 20px;
 }
 
-.welcome-box h1 span {
-    color: #667eea;
-    font-weight: 700;
-}
+    /* Estilos del chat */
+    .chat-container {
+        margin: 0 auto;
+        text-align: left;
+        max-width: 360px;
+        width: 90%;
+        background: #ffffff;
+        padding: 20px;
+        border-radius: 12px;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    }
+
+    .chat-messages {
+        max-height: 300px;
+        overflow-y: auto;
+        border: 1px solid #ddd;
+        padding: 10px;
+        border-radius: 5px;
+        background: #fafafa;
+    }
+
+    .chat-message {
+        margin-bottom: 10px;
+        line-height: 1.4;
+    }
+
+    .chat-message.user {
+        text-align: right;
+        color: #fff;
+        background: #667eea;
+        display: inline-block;
+        padding: 6px 10px;
+        border-radius: 15px 15px 0 15px;
+        margin-left: auto; /* empuja el mensaje hacia la derecha */
+    }
+
+    .chat-message.bot {
+        text-align: left;
+        color: #333;
+        background: #eee;
+        display: inline-block;
+        padding: 6px 10px;
+        border-radius: 15px 15px 15px 0;
+    }
+
+    .chat-input-row {
+        margin-top: 10px;
+        display: flex;
+    }
+
+    #chatInput {
+        flex: 1;
+        padding: 10px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+        font-size: 14px;
+    }
+
+    #chatSend {
+        margin-left: 10px;
+        padding: 10px 20px;
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        color: white;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        font-size: 14px;
+    }
+
+    #chatSend:hover {
+        transform: translateY(-1px);
+    }
 
 .welcome-message {
     color: #666;
@@ -164,6 +224,11 @@ body {
     font-weight: 600;
     cursor: pointer;
     transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.chat-logout {
+    display: block;
+    margin: 20px auto 0;
 }
 
 .btn-logout:hover {

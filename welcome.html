@@ -8,11 +8,17 @@
 </head>
 <body>
     <main class="welcome-container">
-        <div class="welcome-box">
-            <h1>Bienvenido <span id="welcomeUsername"></span></h1>
-            <p class="welcome-message">Ha iniciado sesión correctamente</p>
-            <button class="btn-logout" onclick="logout()">Cerrar Sesión</button>
+        <!-- título del chat ubicado sobre el cuadro -->
+        <h2 class="chat-page-title">Bienvenido al chat de Reconversión de Talentos</h2>
+        <!-- Chat básico con IA -->
+        <div class="chat-container">
+            <div id="chatMessages" class="chat-messages" aria-live="polite"></div>
+            <div class="chat-input-row">
+                <input id="chatInput" type="text" placeholder="Escribe tu consulta..." autocomplete="off" />
+                <button id="chatSend">Enviar</button>
+            </div>
         </div>
+        <button class="btn-logout chat-logout" onclick="logout()">Cerrar Sesión</button>
     </main>
 
     <script src="welcome.js"></script>
